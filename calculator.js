@@ -199,3 +199,8 @@ division.addEventListener("click", () => toDisplay("/"));
 equal.addEventListener("click", calculate);
 clearBtn.addEventListener("click", clearDisplay);
 deleteBtn.addEventListener("click", deleteLast);
+
+document.querySelector("form").addEventListener("submit", (event) => {
+    event.preventDefault();
+    calculate();
+});
